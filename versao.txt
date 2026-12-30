@@ -1,2 +1,2 @@
-klXFG9QU9LEq//T1W7L/ZBKNbjh8HoeFCixmHb2gdIus3JGtKIruSPC2RmIMFXtY5eAHJkZhZ1B3kgQF6n7aAQ==
-{"version":"2.4.0","file":"NWS-PCC-2.4.0.exe","size":8569927,"sha256":"f7d15793788d8f6cce6bff49d15d28b7779550efe603e6791e4b5c886edd5feb","notes":["A versão passa a estar sempre à vista","As atualizações chegam sozinhas","O Connect usa o endereço certo do iPhone para mensagens, contactos e chamadas"]}
+MW5wln9YWEKPt7SU74g89OQ0R3QfWwQaVJ22DqJsELEJvLocrHWdX91IHLIUFdPUEVX29M/mSNIwfa9r5Gh1Bg==
+{"version":"2.4.1","file":"NWS-PCC-2.4.1.exe","size":8565928,"sha256":"c20afd666cdfeafb0743cedba31e90da3fe716c8fb4512089e355a42d06dc021","notes":["O separador «Versão» das Definições cabe numa linha"]}
