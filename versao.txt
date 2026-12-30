@@ -1,2 +1,2 @@
-Dw6emWJFeetPsIa7P8RvD3sA1v4MUcI/J+IHxy0etsa2YhytuNttbJpH0PfZqffzGpEd/QRr4g5qs74F1rHlCg==
-{"version":"2.4.5","file":"NWS-PCC-2.4.5.exe","size":8560132,"sha256":"de2cb079cfa0d3aae516c3809866afa5bc47ae9b22da087883848af3f53814df","notes":["Emails com imagens já se leem bem e têm botão para as mostrar. Avisos do iPhone com o ícone de cada app. As chamadas aparecem sozinhas depois de autorizares."]}
+u3F3aorq9PVRWAOaMtrBMrtTaVoTY9p+ZUK91LOc7gOcr4lZgCZNus4GdpeY6Sd34VktxiUeypN1Kz+LlhLqCg==
+{"version":"2.4.6","file":"NWS-PCC-2.4.6.exe","size":8567495,"sha256":"7f1e66154450e858ae958ec0b651acbcfdd01c6263dc96cfe41bd2dfcb79fda0","notes":["Os avisos do iPhone voltam sozinhos quando a app reinicia, incluindo os que já lá estavam."]}
