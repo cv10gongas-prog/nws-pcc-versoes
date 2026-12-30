@@ -1,2 +1,2 @@
-MW5wln9YWEKPt7SU74g89OQ0R3QfWwQaVJ22DqJsELEJvLocrHWdX91IHLIUFdPUEVX29M/mSNIwfa9r5Gh1Bg==
-{"version":"2.4.1","file":"NWS-PCC-2.4.1.exe","size":8565928,"sha256":"c20afd666cdfeafb0743cedba31e90da3fe716c8fb4512089e355a42d06dc021","notes":["O separador «Versão» das Definições cabe numa linha"]}
+z24YJkcQyLI3zPqIzKEX0+GUMPLq0UaiGu5b9En+W8j+O80AxIyVb1LIOs0U+2nFM5FPB4DIpHSlaXCYrQJKBQ==
+{"version":"2.4.2","file":"NWS-PCC-2.4.2.exe","size":8571598,"sha256":"2a77cd2f67d24e0d422b2ed8da5cca773dc2e04738df728142f57b5a5de96c7e","notes":["A atualização mostra o que está a fazer enquanto o instalador abre"]}
