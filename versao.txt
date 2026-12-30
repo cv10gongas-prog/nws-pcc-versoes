@@ -1,2 +1,2 @@
-u3F3aorq9PVRWAOaMtrBMrtTaVoTY9p+ZUK91LOc7gOcr4lZgCZNus4GdpeY6Sd34VktxiUeypN1Kz+LlhLqCg==
-{"version":"2.4.6","file":"NWS-PCC-2.4.6.exe","size":8567495,"sha256":"7f1e66154450e858ae958ec0b651acbcfdd01c6263dc96cfe41bd2dfcb79fda0","notes":["Os avisos do iPhone voltam sozinhos quando a app reinicia, incluindo os que já lá estavam."]}
+uuU1brBA6dXbanAdKRkAzDLl0LK3+3FWxjq9LUxFa3Rts84MEeFDEmOlYtl15Y4LFDyg/kYkcZPOIaxCNBv5DQ==
+{"version":"2.4.7","file":"NWS-PCC-2.4.7.exe","size":8561869,"sha256":"a7da0ee00337239062f847c01096d6298cc0984432dbfad63616801a1000310d","notes":["Os avisos do iPhone voltam sozinhos quando a app reinicia. A atualização espera se outro programa estiver a usar a app e volta a abri-la se não conseguir."]}
