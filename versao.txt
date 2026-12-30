@@ -1,2 +1,2 @@
-sAfw42rMrr0e5nfzCzdV4KvxoS09/jPN8wAo1BSQUHPgf7F0RYH8WuS5/z6RNT4V0icNbpba3fesD5x3fz8EBA==
-{"version":"2.4.3","file":"NWS-PCC-2.4.3.exe","size":8579542,"sha256":"76dfaa77e736b831d2fec6547c261b9448cf811fc7397e5af42506dd5237db97","notes":["Quando outro programa ocupa as mensagens do iPhone, a aplicação diz qual costuma ser. Se o CRM terminar a sessão, fica registado o motivo."]}
+HDVWttWNIJqULBGINgsJ7lVHTTPBrEZBeaR9LRpd6DwQubKVxYNp3TdbQrDcq9uhNxnuHu9FzgC1tBPAGmkYAQ==
+{"version":"2.4.4","file":"NWS-PCC-2.4.4.exe","size":8559491,"sha256":"7f9946fa75ac1fcd9d1829995c55b6831112189a5d122db16dd9b360d6e47af8","notes":["Enviar email deixa de esperar por uma porta que não responde."]}
