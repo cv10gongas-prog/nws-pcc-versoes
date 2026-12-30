@@ -1,2 +1,2 @@
-HDVWttWNIJqULBGINgsJ7lVHTTPBrEZBeaR9LRpd6DwQubKVxYNp3TdbQrDcq9uhNxnuHu9FzgC1tBPAGmkYAQ==
-{"version":"2.4.4","file":"NWS-PCC-2.4.4.exe","size":8559491,"sha256":"7f9946fa75ac1fcd9d1829995c55b6831112189a5d122db16dd9b360d6e47af8","notes":["Enviar email deixa de esperar por uma porta que não responde."]}
+Dw6emWJFeetPsIa7P8RvD3sA1v4MUcI/J+IHxy0etsa2YhytuNttbJpH0PfZqffzGpEd/QRr4g5qs74F1rHlCg==
+{"version":"2.4.5","file":"NWS-PCC-2.4.5.exe","size":8560132,"sha256":"de2cb079cfa0d3aae516c3809866afa5bc47ae9b22da087883848af3f53814df","notes":["Emails com imagens já se leem bem e têm botão para as mostrar. Avisos do iPhone com o ícone de cada app. As chamadas aparecem sozinhas depois de autorizares."]}
