@@ -1,2 +1,2 @@
-r4X4Wf16Dwuk5dpx5Cq3B0Zyom/JVRI+dB6Jc/gHQr8LFMvqBchJ5/xzBOzKcQ6roMzH0UMrFrTPm2vvdVt9Bg==
-{"version":"2.5.3","file":"NWS-PCC-2.5.3.exe","size":8542483,"sha256":"64f0489aa2c6de62a1e588fd03c46e460256bac1a5c314cd1d1a981b3452e24b","notes":["Escolhe na aplicação o microfone e o som das chamadas."]}
+3qvHQPbBDC0u37kdzNUAIB0SZ6pWO/sQR+wb3DFUxkDHrDosPoplgi4zh1uVXvNYDJZiu9p6d9zfhFxgKj4DDQ==
+{"version":"2.5.4","file":"NWS-PCC-2.5.4.exe","size":8557060,"sha256":"2253ef20594d568a793de72e8c5a19a69e91c70189a8d10db223c09faaa0e6ca","notes":["Connect: mensagens e chamadas atualizam sozinhas, e os avisos do telemóvel ficam por aplicação e podem ser apagados."]}
