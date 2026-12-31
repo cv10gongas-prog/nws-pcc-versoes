@@ -1,2 +1,2 @@
-3qvHQPbBDC0u37kdzNUAIB0SZ6pWO/sQR+wb3DFUxkDHrDosPoplgi4zh1uVXvNYDJZiu9p6d9zfhFxgKj4DDQ==
-{"version":"2.5.4","file":"NWS-PCC-2.5.4.exe","size":8557060,"sha256":"2253ef20594d568a793de72e8c5a19a69e91c70189a8d10db223c09faaa0e6ca","notes":["Connect: mensagens e chamadas atualizam sozinhas, e os avisos do telemóvel ficam por aplicação e podem ser apagados."]}
+k++uF4G5/2HQlNqYt5w0jaJowLSDnUQNzuJ0EZUSh/EH/vKZ6gyNQE2xEyM1vLNw3OwLMMPOh/xvTDCtFjchDg==
+{"version":"2.6.0","file":"NWS-PCC-2.6.0.exe","size":8705692,"sha256":"a1a4b9498570a956a337c8599360c337421bb6bd0c7c21728c8175037a1df5d2","notes":["Nova página Escola, resumos dos emails com IA no teu PC, rato e teclado do PC no telemóvel e FaceTime pedida ao iPhone."]}
