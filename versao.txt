@@ -1,2 +1,2 @@
-vr7fwGEEAASjz7+eoiNEn8TIrE7xPoEmjknQrdd2q/gcp1Lp5AY9I0QeBAZLKCuK9iUL6L7AVI8gJUcBd7h3CA==
-{"version":"2.5.0","file":"NWS-PCC-2.5.0.exe","size":8630140,"sha256":"13547b100000ce1f61ccecac8c320da623014362554b3930dec8f04c020cef3a","notes":["Chamadas do iPhone com o som e o micro do PC, novo ecrã do iPhone, várias contas de email e botão direito refeito."]}
+t0/m91Hq53LD4WXIxhNi1k+efqXgVrVVVyl/lde2y5IiTkaiMSc+MZ/a21kqTqWsUSNOLmnTVCHmwfv3qooLAw==
+{"version":"2.5.1","file":"NWS-PCC-2.5.1.exe","size":8649660,"sha256":"c2a0e45fc28024ef9c01ee21301d3d171079f0c03083c6d19110cbc6a7abf8da","notes":["Corrige as chamadas do iPhone com o som e o micro do PC, que falhavam na 2.5.0."]}
