@@ -1,2 +1,2 @@
-uuU1brBA6dXbanAdKRkAzDLl0LK3+3FWxjq9LUxFa3Rts84MEeFDEmOlYtl15Y4LFDyg/kYkcZPOIaxCNBv5DQ==
-{"version":"2.4.7","file":"NWS-PCC-2.4.7.exe","size":8561869,"sha256":"a7da0ee00337239062f847c01096d6298cc0984432dbfad63616801a1000310d","notes":["Os avisos do iPhone voltam sozinhos quando a app reinicia. A atualização espera se outro programa estiver a usar a app e volta a abri-la se não conseguir."]}
+vr7fwGEEAASjz7+eoiNEn8TIrE7xPoEmjknQrdd2q/gcp1Lp5AY9I0QeBAZLKCuK9iUL6L7AVI8gJUcBd7h3CA==
+{"version":"2.5.0","file":"NWS-PCC-2.5.0.exe","size":8630140,"sha256":"13547b100000ce1f61ccecac8c320da623014362554b3930dec8f04c020cef3a","notes":["Chamadas do iPhone com o som e o micro do PC, novo ecrã do iPhone, várias contas de email e botão direito refeito."]}
