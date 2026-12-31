@@ -1,2 +1,2 @@
-noFPjxnxyrvS0UnahdEOab0XWuFXN9ewUC1waT7sRas+wGGuHLk9SSmYuAaFyNek8sj9h/j/2TTx8CmWTc7vCg==
-{"version":"2.5.2","file":"NWS-PCC-2.5.2.exe","size":8532743,"sha256":"eeeb7969c947b855bc78c7ce73853edfed13bf9223da9c7c9dac39a27a1bd9ab","notes":["Avisos à tua escolha em Definições, Avisos: email, telemóvel, chamadas, CRM, tarefas e computador, cada um com o seu ícone, som e página. Explica melhor quando o antivírus está a verificar a aplicação e as chamadas ainda não podem ligar."]}
+r4X4Wf16Dwuk5dpx5Cq3B0Zyom/JVRI+dB6Jc/gHQr8LFMvqBchJ5/xzBOzKcQ6roMzH0UMrFrTPm2vvdVt9Bg==
+{"version":"2.5.3","file":"NWS-PCC-2.5.3.exe","size":8542483,"sha256":"64f0489aa2c6de62a1e588fd03c46e460256bac1a5c314cd1d1a981b3452e24b","notes":["Escolhe na aplicação o microfone e o som das chamadas."]}
