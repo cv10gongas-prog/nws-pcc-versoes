@@ -1,2 +1,2 @@
-0OWdvWLoB+PkUyD77OqeqRaZnpt5eKkRqimDDmWO5SwCFQ7CEBCkgDlKrFSCmyuF5gn7vTmvzColSJj4SVOtCw==
-{"version":"2.7.1","file":"NWS-PCC-2.7.1.exe","size":10557536,"sha256":"c1332e11365c2e3e6c1599a16b8b27835a57ca642373c2f4cb20be9b8f49c0e3","notes":["O iPhone encontra o NWS em «Duplicar ecrã» mesmo com uma VPN ligada, FaceTime direta em Chamadas, bateria e operadora no topo e um telemóvel redesenhado."]}
+fxtmTzNvzeqRafHIfObpC4ogUwuV83G/BvxJ83FN4dk0E45gwLmMAymrcRPBAC1K7a0Wl59la3wwBc4J1bU+BA==
+{"version":"2.7.2","file":"NWS-PCC-2.7.2.exe","size":10558782,"sha256":"24a4d61eeb69a2b7dc707f4b9e66a2cc9a51cd75ab12be20cef49bf64fb46394","notes":["O ecrã do iPhone já não cai ao ligar, e o nível de bateria é o certo."]}

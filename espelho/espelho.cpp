@@ -27,6 +27,7 @@ extern "C" {
 #include "dnssd.h"
 #include "logger.h"
 #include "raop.h"
+#include "raop_ntp.h"
 #include "stream.h"
 }
 
@@ -53,7 +54,8 @@ extern "C" {
 static void audio_process(void *, raop_ntp_t *, audio_decode_struct *) {}
 static void video_process(void *, raop_ntp_t *, video_decode_struct *d) {
     heard = GetTickCount64();
-    if (d->is_h265 || d->data_len <= 0) return;
+    // A biblioteca marca com 1 no início o que não conseguiu decifrar.
+    if (d->is_h265 || d->data_len <= 0 || d->data[0]) return;
     showing = true;
     tell('V', d->data, (size_t)d->data_len);
 }
@@ -72,6 +74,12 @@ static int set_codec(void *, video_codec_t codec, unsigned short, unsigned short
     return codec == VIDEO_CODEC_H264 ? 0 : -1;
 }
 static double client_volume(void *) { return 0.0; }
+// A biblioteca chama estas duas sem ver se existem. O som fica no telemóvel e não há palavra-passe.
+static void audio_format(void *, unsigned char *, unsigned short *, bool *, bool *, uint64_t *) {}
+static const char *password(void *, int *len) {
+    *len = 0;
+    return nullptr;
+}
 static void report_client(void *, char *, char *, char *name, bool *admit) {
     *admit = true;
     heard = GetTickCount64();
@@ -121,6 +129,8 @@ int main(int argc, char **argv) {
     cb.video_reset = video_reset;
     cb.video_set_codec_and_size = set_codec;
     cb.audio_set_client_volume = client_volume;
+    cb.audio_get_format = audio_format;
+    cb.passwd = password;
     cb.report_client_request = report_client;
     cb.on_video_play = video_play;
     cb.on_video_scrub = video_number;
@@ -129,6 +139,8 @@ int main(int argc, char **argv) {
     cb.on_video_playlist_remove = playlist_remove;
     cb.on_video_acquire_playback_info = playback_info;
 
+    // Sem isto o acerto do relógio com o telemóvel divide por zero.
+    raop_ntp_global_init();
     raop_t *raop = raop_init(&cb);
     if (!raop) return fail("receptor");
     raop_set_log_callback(raop, quiet, nullptr);
