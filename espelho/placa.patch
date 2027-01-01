@@ -1,0 +1,55 @@
+diff --git a/lib/mdnsd/mdnsd.c b/lib/mdnsd/mdnsd.c
+index 97a1ba6..b9f7a85 100644
+--- a/lib/mdnsd/mdnsd.c
++++ b/lib/mdnsd/mdnsd.c
+@@ -345,10 +345,35 @@ static int mdns_query_type_matches(uint16_t query_type, uint16_t record_type)
+     return query_type == record_type || query_type == DNS_TYPE_ANY;
+ }
+ 
++#ifdef _WIN32
++/* NWS: a VPN adapter (Radmin, Hamachi...) may come first and have a gateway too, and then the phone never
++ * sees the announcement. Only real cards count, and a home-network address wins over any other. */
++static int mdns_card_score(const IP_ADAPTER_ADDRESSES *card, uint32_t addr)
++{
++    static const wchar_t *const unreal[] = { L"VPN", L"TAP-", L"Hamachi", L"WireGuard", L"Tailscale",
++                                             L"ZeroTier", L"VMware" };
++    uint32_t ip = ntohl(addr);
++    int home = (ip >> 16) == 0xC0A8 || (ip >> 24) == 10 || (ip >> 20) == 0xAC1;
++    size_t i;
++
++    if (card->IfType != IF_TYPE_ETHERNET_CSMACD && card->IfType != IF_TYPE_IEEE80211) {
++        return 1;
++    }
++    for (i = 0; i < sizeof(unreal) / sizeof(unreal[0]); i++) {
++        if (wcsstr(card->Description, unreal[i]) != NULL) {
++            return 1;
++        }
++    }
++    return home ? 3 : 2;
++}
++#endif
++
+ static uint32_t mdns_get_default_ipv4(void)
+ {
+     uint32_t addr = 0;
+ #ifdef _WIN32
++    int best = 0;
++    ULONG best_metric = 0;
+     ULONG buflen = 15000;
+     PIP_ADAPTER_ADDRESSES pAddresses = NULL;
+     DWORD dwRetVal = 0;
+@@ -381,8 +406,12 @@ static uint32_t mdns_get_default_ipv4(void)
+                 
+                 if (pCurr->FirstUnicastAddress != NULL) {
+                     struct sockaddr_in *sockaddr_ipv4 = (struct sockaddr_in *)pCurr->FirstUnicastAddress->Address.lpSockaddr;
+-                    addr = sockaddr_ipv4->sin_addr.s_addr;
+-                    break; 
++                    int score = mdns_card_score(pCurr, sockaddr_ipv4->sin_addr.s_addr);
++                    if (score > best || (score == best && pCurr->Ipv4Metric < best_metric)) {
++                        best = score;
++                        best_metric = pCurr->Ipv4Metric;
++                        addr = sockaddr_ipv4->sin_addr.s_addr;
++                    }
+                 }
+             }
+             pCurr = pCurr->Next;

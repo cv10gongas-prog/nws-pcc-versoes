@@ -1,2 +1,2 @@
-F05cXisZ7MYv53QQjNU3A8FirbpK7Mrkn3AFA/aezScELshGtSIfO+HfzVxaT7emzjNe1g1E7f+wf+dCHSpxAg==
-{"version":"2.7.0","file":"NWS-PCC-2.7.0.exe","size":10555457,"sha256":"ce4eb6a48dfedd2a7aa836b5ac3fd4acfb5f4800e75ecdf4e51d52504d0823cb","notes":["As mensagens que envias aparecem logo e a lista atualiza-se sozinha. Ecrã do iPhone em Controlar, FaceTime em cada contacto, escolha da conta e modelos no email."]}
+0OWdvWLoB+PkUyD77OqeqRaZnpt5eKkRqimDDmWO5SwCFQ7CEBCkgDlKrFSCmyuF5gn7vTmvzColSJj4SVOtCw==
+{"version":"2.7.1","file":"NWS-PCC-2.7.1.exe","size":10557536,"sha256":"c1332e11365c2e3e6c1599a16b8b27835a57ca642373c2f4cb20be9b8f49c0e3","notes":["O iPhone encontra o NWS em «Duplicar ecrã» mesmo com uma VPN ligada, FaceTime direta em Chamadas, bateria e operadora no topo e um telemóvel redesenhado."]}
