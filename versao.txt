@@ -1,2 +1,2 @@
-k++uF4G5/2HQlNqYt5w0jaJowLSDnUQNzuJ0EZUSh/EH/vKZ6gyNQE2xEyM1vLNw3OwLMMPOh/xvTDCtFjchDg==
-{"version":"2.6.0","file":"NWS-PCC-2.6.0.exe","size":8705692,"sha256":"a1a4b9498570a956a337c8599360c337421bb6bd0c7c21728c8175037a1df5d2","notes":["Nova página Escola, resumos dos emails com IA no teu PC, rato e teclado do PC no telemóvel e FaceTime pedida ao iPhone."]}
+DUgm94vBE6oo3KM4tiWH4aF/VrtT7Bc+teaMKWwzcproSS/Kjwio9Umi4i+uRk6vntdbke54Br422tUmIr4nAg==
+{"version":"2.6.1","file":"NWS-PCC-2.6.1.exe","size":8729692,"sha256":"e24f22c6bd4e8d79230c945ca42c1be10809d97262abf6103f43e0431eaf75ff","notes":["Os emails passam a ter resumo sem ser preciso instalar IA nenhuma, e a Escola lê testes e horários do Inovar ou de um texto da mesma forma."]}
