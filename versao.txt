@@ -1,2 +1,2 @@
-fxtmTzNvzeqRafHIfObpC4ogUwuV83G/BvxJ83FN4dk0E45gwLmMAymrcRPBAC1K7a0Wl59la3wwBc4J1bU+BA==
-{"version":"2.7.2","file":"NWS-PCC-2.7.2.exe","size":10558782,"sha256":"24a4d61eeb69a2b7dc707f4b9e66a2cc9a51cd75ab12be20cef49bf64fb46394","notes":["O ecrã do iPhone já não cai ao ligar, e o nível de bateria é o certo."]}
+zhWd3LI4D4YbYRot+P0vDhngM83+8t31CdCKta9GVScl9fPVDlrvTQRybA71P0PqQmMsGPJ/f9ug3I5+ralhDw==
+{"version":"2.8.0","file":"NWS-PCC-2.8.0.exe","size":10500348,"sha256":"260508d0674d9541731038557d11e7c5f67b9eb5b760df8241d21ae5f8638981","notes":["Rato do iPhone sem atraso e ecrã inteiro, mensagens em tempo real, marcar todos os mails de uma vez e FaceTime confirmada no PC."]}
