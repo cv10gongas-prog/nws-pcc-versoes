@@ -1,2 +1,2 @@
-DUgm94vBE6oo3KM4tiWH4aF/VrtT7Bc+teaMKWwzcproSS/Kjwio9Umi4i+uRk6vntdbke54Br422tUmIr4nAg==
-{"version":"2.6.1","file":"NWS-PCC-2.6.1.exe","size":8729692,"sha256":"e24f22c6bd4e8d79230c945ca42c1be10809d97262abf6103f43e0431eaf75ff","notes":["Os emails passam a ter resumo sem ser preciso instalar IA nenhuma, e a Escola lê testes e horários do Inovar ou de um texto da mesma forma."]}
+F05cXisZ7MYv53QQjNU3A8FirbpK7Mrkn3AFA/aezScELshGtSIfO+HfzVxaT7emzjNe1g1E7f+wf+dCHSpxAg==
+{"version":"2.7.0","file":"NWS-PCC-2.7.0.exe","size":10555457,"sha256":"ce4eb6a48dfedd2a7aa836b5ac3fd4acfb5f4800e75ecdf4e51d52504d0823cb","notes":["As mensagens que envias aparecem logo e a lista atualiza-se sozinha. Ecrã do iPhone em Controlar, FaceTime em cada contacto, escolha da conta e modelos no email."]}
