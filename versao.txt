@@ -1,2 +1,2 @@
-+gIAOJacLLxHu4F61TnK72it+rhVdOUiO96ElGrcUdudh3nHwd3sy/xYlIKasZuga5toNdQ7yzxuC3gDggz8Cg==
-{"version":"2.10.0","file":"NWS-PCC-2.10.0.exe","size":10849750,"sha256":"14e2045582358273b5bbea6a2798d8355fbb04a1b80699b33660ebaab82d1b50","notes":["O som do iPhone sai no PC quando duplicas o ecrã, e o ecrã inteiro deitado ocupa o monitor todo."]}
+4Vug+Z9fhCEpi6VC74/0h3+/Y2bvyK5e/5h6NCfgDTiPBCwm8LKpCWmGUMyQ9OilfQp7XwFgoG7EkQQk3SOKDQ==
+{"version":"2.12.0","file":"NWS-PCC-2.12.0.exe","size":10870262,"sha256":"024806a494e087ef182c282bb367b9de1ab07a4d23a0dcbb713eeff3212f6de1","notes":["O clique no iPhone sai logo, a roda do rato passa vídeos e um botão duplica o ecrã do iPhone."]}
