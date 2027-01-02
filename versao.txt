@@ -1,2 +1,2 @@
-4Vug+Z9fhCEpi6VC74/0h3+/Y2bvyK5e/5h6NCfgDTiPBCwm8LKpCWmGUMyQ9OilfQp7XwFgoG7EkQQk3SOKDQ==
-{"version":"2.12.0","file":"NWS-PCC-2.12.0.exe","size":10870262,"sha256":"024806a494e087ef182c282bb367b9de1ab07a4d23a0dcbb713eeff3212f6de1","notes":["O clique no iPhone sai logo, a roda do rato passa vídeos e um botão duplica o ecrã do iPhone."]}
+y/Lp0R/pICYz+civ2cVEfAZjuQBMUXuzYFssRtOe+TPjRQDt4/GwMVBLA8314X6o7huUpdoYSAKmOn/TyEQ/BQ==
+{"version":"2.13.0","file":"NWS-PCC-2.13.0.exe","size":10944962,"sha256":"8717c59e15f3a6e9747f67829052390f63e2d9613b8e2e1bf6a247e6ca1d47f9","notes":["As contas do Zoho entram pela página oficial do Zoho, também no plano gratuito, e deixam de ir para o servidor cPanel."]}
