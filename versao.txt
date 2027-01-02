@@ -1,2 +1,2 @@
-y/Lp0R/pICYz+civ2cVEfAZjuQBMUXuzYFssRtOe+TPjRQDt4/GwMVBLA8314X6o7huUpdoYSAKmOn/TyEQ/BQ==
-{"version":"2.13.0","file":"NWS-PCC-2.13.0.exe","size":10944962,"sha256":"8717c59e15f3a6e9747f67829052390f63e2d9613b8e2e1bf6a247e6ca1d47f9","notes":["As contas do Zoho entram pela página oficial do Zoho, também no plano gratuito, e deixam de ir para o servidor cPanel."]}
+K0LA2DL3V+WOgkA9JkqHXyT3G9Ca+Fwux96LdWwUMHLSX/ty2vBnKEhn2AFInVITg+B/p9rptBAoV59tiNX4Bg==
+{"version":"2.14.0","file":"NWS-PCC-2.14.0.exe","size":10932663,"sha256":"5e486a751c5ca70e0918af68000db30de2fdd9bcbdfac50eb1af2ca739ef4c61","notes":["No email, escolhes a ordem das contas e quais entram em «Todas as entradas». As outras ficam à parte, em baixo."]}
