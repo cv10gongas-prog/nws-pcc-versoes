@@ -3,6 +3,7 @@
 import { spawn } from 'node:child_process';
 import { createCipheriv, createHash } from 'node:crypto';
 import { createSocket } from 'node:dgram';
+import { readFileSync } from 'node:fs';
 import { connect } from 'node:net';
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -183,24 +184,27 @@ const channel = numberIn(
   ),
   'dataPort',
 );
-await good(
-  'canal do som',
-  'SETUP',
-  url,
-  bplist({
-    streams: [
-      {
-        type: 96,
-        ct: 8,
-        sr: 44100,
-        spf: 480,
-        audioFormat: 16777216,
-        controlPort: clock.address().port,
-        isMedia: true,
-        usingScreen: true,
-      },
-    ],
-  }),
+const sound = numberIn(
+  await good(
+    'canal do som',
+    'SETUP',
+    url,
+    bplist({
+      streams: [
+        {
+          type: 96,
+          ct: 8,
+          sr: 44100,
+          spf: 480,
+          audioFormat: 16777216,
+          controlPort: clock.address().port,
+          isMedia: true,
+          usingScreen: true,
+        },
+      ],
+    }),
+  ),
+  'dataPort',
 );
 await good('começo da transmissão', 'RECORD', url);
 await good('volume', 'SET_PARAMETER', url, Buffer.from('volume: -20.000000\r\n'), 'text/parameters');
@@ -240,6 +244,39 @@ const expected = pictures.map((p, i) => Buffer.concat(i ? [mark, p] : [mark, sps
 if (!Buffer.concat(frames()).equals(Buffer.concat(expected)))
   stop(`a imagem não chegou inteira: ${frames().length} de ${pictures.length} quadros`);
 alive('a imagem cifrada chega inteira');
+// O som vai cifrado de outra maneira: cada pacote por si, e o resto que não enche 16 bytes segue às claras.
+const packets = [];
+for (let b = readFileSync(new URL('som.bin', import.meta.url)), at = 0; at < b.length;) {
+  const size = b.readUInt16LE(at);
+  packets.push(b.subarray(at + 2, at + 2 + size));
+  at += 2 + size;
+}
+for (const [i, p] of packets.entries()) {
+  const head = Buffer.alloc(12);
+  head.set([0x80, 0x60]);
+  head.writeUInt16BE(100 + i, 2);
+  head.writeUInt32BE(5000 + i * 480, 4);
+  const whole = p.length - (p.length % 16);
+  const c = createCipheriv('aes-128-cbc', KEY, Buffer.alloc(16, 9)).setAutoPadding(false);
+  clock.send(Buffer.concat([head, c.update(p.subarray(0, whole)), p.subarray(whole)]), sound, '127.0.0.1');
+  await wait(8);
+}
+const heard = () => Buffer.concat(blocks.filter((b) => b[0] === 'S').map((b) => b[1]));
+for (let i = 0; i < 30 && heard().length < packets.length * 480 * 4 && over === null; i++) await wait(100);
+const pcm = heard();
+let [ups, peak, was] = [0, 0, 0];
+const from = 20 * 480 * 4;
+for (let at = from; at + 4 <= pcm.length; at += 4) {
+  const v = pcm.readInt16LE(at);
+  if (was < 0 && v >= 0) ups++;
+  was = v;
+  peak = Math.max(peak, Math.abs(pcm.readInt16LE(at + 2)));
+}
+const tone = (ups * 44100) / ((pcm.length - from) / 4);
+// O volume pedido acima, -20 dB, é um décimo: 16000 passa a 1600.
+if (pcm.length < (packets.length - 5) * 480 * 4 || Math.abs(tone - 1000) > 15 || Math.abs(peak - 1600) > 200)
+  stop(`o som não chegou inteiro: ${pcm.length} bytes, ${tone.toFixed()} Hz, pico ${peak}`);
+alive('o som cifrado chega inteiro e com o volume do iPhone');
 await wait(3500);
 alive('ligação estável durante uns segundos');
 child.stdin.end();

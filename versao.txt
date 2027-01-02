@@ -1,2 +1,2 @@
-A/M0MOf3vTufDGtoummWZ8fH4n6XO4+JplbhgR9rAsZ/rjzHw9OOQ/RECQeViOpfeDJ0YVkV0vRdsRiKOf5CDQ==
-{"version":"2.9.0","file":"NWS-PCC-2.9.0.exe","size":10505143,"sha256":"e06dc9635dc3a09ee9ba3cd33e9ad9923621b6aff59682fcb3cbaa5dc5072482","notes":["Arrastar com o rato corrigido e menos atraso, FaceTime com a câmara do PC, e como tirar a bola do AssistiveTouch."]}
++gIAOJacLLxHu4F61TnK72it+rhVdOUiO96ElGrcUdudh3nHwd3sy/xYlIKasZuga5toNdQ7yzxuC3gDggz8Cg==
+{"version":"2.10.0","file":"NWS-PCC-2.10.0.exe","size":10849750,"sha256":"14e2045582358273b5bbea6a2798d8355fbb04a1b80699b33660ebaab82d1b50","notes":["O som do iPhone sai no PC quando duplicas o ecrã, e o ecrã inteiro deitado ocupa o monitor todo."]}

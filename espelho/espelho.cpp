@@ -7,6 +7,7 @@
 // Saída: blocos [tipo: 1 byte][tamanho: 4 bytes, little-endian][conteúdo]
 //   P pronto, com a porta em texto       L ligado, com o nome do telemóvel
 //   V um quadro H.264 em formato Annex B E falha, com a razão em texto
+//   S som: 16 bits little-endian, dois canais, 44 100 Hz
 // Acaba quando a entrada fecha (quem o abriu saiu) ou quando o telemóvel deixa de duplicar o ecrã.
 #include <winsock2.h>
 #include <windows.h>
@@ -30,6 +31,7 @@ extern "C" {
 #include "raop_ntp.h"
 #include "stream.h"
 }
+#include "som.h"
 
 static std::mutex out;
 static std::atomic<int> open_links{0};
@@ -37,6 +39,8 @@ static std::atomic<bool> showing{false};
 static std::atomic<bool> over{false};
 static std::atomic<ULONGLONG> heard{0};
 static HANDLE wake;
+static Sound sound;
+static std::atomic<float> gain{1.0f};
 
 static void finish() {
     over = true;
@@ -51,7 +55,14 @@ static void tell(char kind, const void *data, size_t size) {
 static void tell(char kind, const std::string &s) { tell(kind, s.data(), s.size()); }
 
 extern "C" {
-static void audio_process(void *, raop_ntp_t *, audio_decode_struct *) {}
+// Chega sempre na mesma linha de execução, tal como o aviso para esvaziar.
+static void audio_process(void *, raop_ntp_t *, audio_decode_struct *a) {
+    auto pcm = sound.decode(a->ct, a->data, a->data_len, gain);
+    if (!pcm.empty()) tell('S', pcm.data(), pcm.size() * sizeof pcm[0]);
+}
+static void audio_flush(void *) { sound.flush(); }
+// O volume do iPhone vem em decibéis, de -30 a 0; -144 é sem som.
+static void audio_volume(void *, float db) { gain = db <= -100 ? 0.0f : std::pow(10.0f, std::min(db, 0.0f) / 20); }
 static void video_process(void *, raop_ntp_t *, video_decode_struct *d) {
     heard = GetTickCount64();
     // A biblioteca marca com 1 no início o que não conseguiu decifrar.
@@ -74,7 +85,7 @@ static int set_codec(void *, video_codec_t codec, unsigned short, unsigned short
     return codec == VIDEO_CODEC_H264 ? 0 : -1;
 }
 static double client_volume(void *) { return 0.0; }
-// A biblioteca chama estas duas sem ver se existem. O som fica no telemóvel e não há palavra-passe.
+// A biblioteca chama estas duas sem ver se existem. Não há palavra-passe.
 static void audio_format(void *, unsigned char *, unsigned short *, bool *, bool *, uint64_t *) {}
 static const char *password(void *, int *len) {
     *len = 0;
@@ -128,6 +139,8 @@ int main(int argc, char **argv) {
     cb.conn_reset = conn_reset;
     cb.video_reset = video_reset;
     cb.video_set_codec_and_size = set_codec;
+    cb.audio_flush = audio_flush;
+    cb.audio_set_volume = audio_volume;
     cb.audio_set_client_volume = client_volume;
     cb.audio_get_format = audio_format;
     cb.passwd = password;
